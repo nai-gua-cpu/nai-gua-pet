@@ -1,7 +1,7 @@
 {
   "id": "milk-frog",
-  "displayName": "奶蛙",
-  "description": "叼着吐司、背着书包、拎着紫色锥形瓶的科研奶蛙桌宠",
+  "displayName": "奶蛙 (吐司版)",
+  "description": "基于 nai-gua 形象制作的 3D 黏土风科研奶蛙桌宠（带吐司版）",
   "spriteVersionNumber": 2,
   "spritesheetPath": "spritesheet.webp"
 }
