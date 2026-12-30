@@ -1,6 +1,6 @@
-# NAIGUA — Codex Desktop Pet 🐸🍞🧪
+# nai-gua — Codex Desktop Pet 🐸🍞🧪
 
-一个基于 `NAIGUA` 形象制作的 **OpenAI Codex Desktop Pet (v2)** 动态桌宠：叼着吐司、背着书包、夹着书本、拎着发光紫色锥形瓶，陪你写代码与跑实验！
+一个基于 `nai-gua` 形象制作的 **OpenAI Codex Desktop Pet (v2)** 动态桌宠：叼着吐司、背着书包、夹着书本、拎着发光紫色锥形瓶，陪你写代码与跑实验！
 
 ![Milk Frog Preview](preview_hero.png)
 
@@ -19,15 +19,17 @@
 
 ## 安装方法
 
-将本仓库中的 `pet.json` 和 `spritesheet.webp` 放入 Codex 桌宠目录即可（**不会影响任何现有记忆、Skill 或配置**）：
+### 方式一：OpenAI Codex 桌面端（官方 Codex Pets v2）
 
-### Windows
+将本仓库根目录的 `pet.json` 和 `spritesheet.webp` 放入 Codex 桌宠目录即可（**不会影响任何现有记忆、Skill 或配置**）：
+
+#### Windows
 ```powershell
 mkdir "$env:USERPROFILE\.codex\pets\milk-frog" -Force
 Copy-Item pet.json, spritesheet.webp "$env:USERPROFILE\.codex\pets\milk-frog\"
 ```
 
-### macOS / Linux
+#### macOS / Linux
 ```bash
 mkdir -p ~/.codex/pets/milk-frog
 cp pet.json spritesheet.webp ~/.codex/pets/milk-frog/
@@ -36,6 +38,20 @@ cp pet.json spritesheet.webp ~/.codex/pets/milk-frog/
 然后在 Codex 桌面端中：
 1. 输入 `/pet` 唤醒桌宠
 2. 打开 **Settings → Appearance → Pets**，点击 **Refresh** 并选择 **「奶蛙」**（若未刷新，完全退出托盘图标后重开即可）
+
+---
+
+### 方式二：豆包桌宠（PetAgent / 通用豆包桌宠）
+
+本仓库已内置完整的豆包桌宠兼容包，位于 [`doubao-pet/`](doubao-pet/)：
+
+#### 1. 豆包桌宠 PetAgent（`CianLaw/pet-agent`）
+已配好 `skin.json`、高清透明 `pet.png` 以及自动眨眼帧（`eyes_half.png`、`eyes_closed.png`）：
+1. 将 [`doubao-pet/pet-agent/nai-gua/`](doubao-pet/pet-agent/nai-gua/) 整个文件夹复制到 PetAgent 的 `assets/skin/` 目录下（最终路径为 `assets/skin/nai-gua/`）
+2. 右键桌宠 → 打开皮肤设置 → 点击 **刷新列表**，选择 **「奶蛙 (nai-gua)」** 即可启用并自动眨眼
+
+#### 2. 豆包任务模式 / Python / Electron 通用桌宠
+[`doubao-pet/animations/`](doubao-pet/animations/) 中已拆好高清透明静图 `pet.png` 以及 9 个状态的透明动图（`idle.gif`、`running-right.gif`、`running-left.gif`、`waving.gif`、`jumping.gif`、`failed.gif`、`waiting.gif`、`working.gif`、`review.gif`），可直接替换到对应桌宠的 `assets/` 或贴图目录使用。
 
 ## 自定义重渲染
 本仓库附带了完整的 Python 2.5D 程序化精灵图生成器 `generate_pet.py`（依赖 `Pillow` 与 `numpy`）：
