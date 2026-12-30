@@ -1,4 +1,4 @@
-# nai-gua — Codex & 豆包 Desktop Pet 🐸🍞🧪
+# NAIGUA — Codex & 豆包 Desktop Pet 🐸🍞🧪
 
 一个基于 `nai-gua` 形象制作的 **3D 黏土风** 动态桌宠，同时兼容 **OpenAI Codex Desktop Pet (v2)** 与 **豆包桌宠（PetAgent / 通用动图）**，内含两套可共存版本：
 
@@ -70,5 +70,4 @@ python3 generate_pet.py
 
 ## 协议与免责声明（License & Disclaimer）
 - **代码与脚本（`build_from_grid.py` / `generate_pet.py`）**：基于 [GNU GPL v3.0](LICENSE) 协议开源。
-- **桌宠图片与动画素材**：基于 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) 协议共享（署名-非商业性使用-相同方式共享，仅供个人学习与娱乐，**禁止商用**）。
-- **免责声明**：本仓库中的桌宠图片由个人使用 AI 生成，原始奶蛙形象版权归原权利人所有，本仓库不主张原角色版权；请勿用于任何商业用途。
+- **桌宠图片与动画素材**：基于 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) 协议共享（署名-非商业性使用-相同方式共享，**禁止商用**）。
