@@ -1,8 +1,13 @@
-# nai-gua — Codex Desktop Pet 🐸🍞🧪
+# nai-gua — Codex & 豆包 Desktop Pet 🐸🍞🧪
 
-一个基于 `nai-gua` 形象制作的 **OpenAI Codex Desktop Pet (v2)** 动态桌宠：叼着吐司、背着书包、夹着书本、拎着发光紫色锥形瓶，陪你写代码与跑实验！
+一个基于 `nai-gua` 形象制作的 **3D 黏土风** 动态桌宠，同时兼容 **OpenAI Codex Desktop Pet (v2)** 与 **豆包桌宠（PetAgent / 通用动图）**，内含两套可共存版本：
 
-![Milk Frog Preview](preview_hero.png)
+1. **带吐司版（`milk-frog`）**：仓库根目录（`pet.json` + `spritesheet.webp`）及 `doubao-pet/`
+2. **无吐司微笑版（`milk-frog-plain`）**：[`no-toast/`](no-toast/) 目录（内含 Codex v2 与豆包桌宠全套素材）
+
+| 带吐司版 (`milk-frog`) | 无吐司微笑版 (`milk-frog-plain`) |
+| :---: | :---: |
+| ![Toast Preview](preview_hero.png) | ![No-Toast Preview](no-toast/preview_hero.png) |
 
 ## 特性
 - **Codex Pets v2 官方规格**：`1536 × 2288` px 透明 RGBA WebP（8 列 × 11 行，单帧 `192 × 208` px）
