@@ -1,0 +1,11 @@
+{
+  "name": "奶蛙·无吐司版 (nai-gua)",
+  "desc": "基于 nai-gua 形象制作的 3D 黏土风科研奶蛙桌宠（无吐司微笑版）",
+  "theme": {
+    "mode": "light",
+    "accent": "#f0a800"
+  },
+  "rig": {
+    "blink": true
+  }
+}
