@@ -1,6 +1,6 @@
-# nai-gua — Codex Desktop Pet 🐸🍞🧪
+# NAIGUA — Codex Desktop Pet 🐸🍞🧪
 
-一个基于 `nai-gua` 形象制作的 **OpenAI Codex Desktop Pet (v2)** 动态桌宠：叼着吐司、背着书包、夹着书本、拎着发光紫色锥形瓶，陪你写代码与跑实验！
+一个基于 `NAIGUA` 形象制作的 **OpenAI Codex Desktop Pet (v2)** 动态桌宠：叼着吐司、背着书包、夹着书本、拎着发光紫色锥形瓶，陪你写代码与跑实验！
 
 ![Milk Frog Preview](preview_hero.png)
 
